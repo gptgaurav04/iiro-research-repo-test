@@ -1,0 +1,67 @@
+{
+  "repository": {
+    "name": "IIRO Research Repository",
+    "description": "Open-access research repository for independent and interdisciplinary research",
+    "url": "https://iiro.in",
+    "version": "1.0.0"
+  },
+  "papers": [
+    {
+      "id": "iiro-2024-001",
+      "title": "Climate Resilience in Urban Informal Settlements: A Participatory Action Research Framework",
+      "authors": ["Priya Sharma", "Arjun Mehta", "Leila Hassan"],
+      "affiliations": ["Independent Institute for Interdisciplinary Research", "Jawaharlal Nehru University", "Cairo University"],
+      "year": 2024,
+      "abstract": "This paper presents a participatory action research (PAR) framework for building climate resilience in urban informal settlements across the Global South. Drawing on fieldwork conducted in Mumbai, Cairo, and Nairobi, we develop a community-led adaptation model that integrates indigenous knowledge systems with modern climate science. Our findings suggest that bottom-up resilience strategies, when institutionally supported, outperform top-down interventions in both cost-effectiveness and long-term sustainability.",
+      "keywords": ["climate resilience", "informal settlements", "participatory action research", "urban adaptation", "Global South"],
+      "topic": "Environmental Studies",
+      "doi": "10.5281/zenodo.1234567",
+      "dataset_link": "https://zenodo.org/record/1234567",
+      "code_repository": "",
+      "pdf_link": "papers/iiro-2024-001.pdf",
+      "license": "CC BY 4.0",
+      "citation": "Sharma, P., Mehta, A., & Hassan, L. (2024). Climate Resilience in Urban Informal Settlements: A Participatory Action Research Framework. IIRO Research Repository. https://doi.org/10.5281/zenodo.1234567",
+      "orcid": ["0000-0002-1234-5678", "0000-0001-9876-5432", ""],
+      "submitted": "2024-01-15",
+      "published": "2024-02-10"
+    },
+    {
+      "id": "iiro-2024-002",
+      "title": "Decolonising Data: Epistemic Justice and Community Ownership in Digital Research Infrastructures",
+      "authors": ["Nomvula Dlamini", "Rohan Verma"],
+      "affiliations": ["University of the Witwatersrand", "Ashoka University"],
+      "year": 2024,
+      "abstract": "As data-driven research becomes increasingly central to global knowledge production, questions of who owns, controls, and benefits from research data remain unresolved. This paper argues for a decolonial approach to data governance in research infrastructures, drawing on critical data studies and postcolonial theory. We propose a community-consent framework that centers epistemic justice and challenges extractivist models of data collection.",
+      "keywords": ["data sovereignty", "decolonial research", "epistemic justice", "open science", "data governance"],
+      "topic": "Science & Technology Studies",
+      "doi": "10.5281/zenodo.2345678",
+      "dataset_link": "",
+      "code_repository": "https://github.com/example/decolonising-data",
+      "pdf_link": "papers/iiro-2024-002.pdf",
+      "license": "CC BY-SA 4.0",
+      "citation": "Dlamini, N., & Verma, R. (2024). Decolonising Data: Epistemic Justice and Community Ownership in Digital Research Infrastructures. IIRO Research Repository. https://doi.org/10.5281/zenodo.2345678",
+      "orcid": ["0000-0003-2222-1111", ""],
+      "submitted": "2024-03-01",
+      "published": "2024-03-28"
+    },
+    {
+      "id": "iiro-2023-001",
+      "title": "Collective Intelligence and Democratic Deliberation: Lessons from Digital Citizen Assemblies",
+      "authors": ["Fatima Al-Rashid", "Samuel Okonkwo", "Mei Lin Chen"],
+      "affiliations": ["American University of Beirut", "Independent Researcher", "National Taiwan University"],
+      "year": 2023,
+      "abstract": "Digital citizen assemblies have emerged as a promising mechanism for scaling deliberative democracy. This comparative study examines twelve digital citizen assemblies conducted between 2020–2023 across diverse geopolitical contexts. Using mixed-methods analysis, we identify design patterns that enhance collective intelligence while mitigating polarisation and elite capture. Our findings contribute to the theory and practice of digital democracy.",
+      "keywords": ["citizen assembly", "deliberative democracy", "collective intelligence", "digital participation", "governance"],
+      "topic": "Political Science",
+      "doi": "10.5281/zenodo.3456789",
+      "dataset_link": "https://zenodo.org/record/3456789",
+      "code_repository": "https://github.com/example/citizen-assembly-data",
+      "pdf_link": "papers/iiro-2023-001.pdf",
+      "license": "CC BY 4.0",
+      "citation": "Al-Rashid, F., Okonkwo, S., & Chen, M. L. (2023). Collective Intelligence and Democratic Deliberation: Lessons from Digital Citizen Assemblies. IIRO Research Repository. https://doi.org/10.5281/zenodo.3456789",
+      "orcid": ["", "0000-0002-7777-8888", ""],
+      "submitted": "2023-09-10",
+      "published": "2023-10-05"
+    }
+  ]
+}

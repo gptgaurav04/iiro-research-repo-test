@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper — IIRO Research Repository</title>
+  <meta name="description" content="View paper details, abstract, authors, citation, and download PDF from the IIRO open-access research repository." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-wrap">
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="IIRO Repository Home">
+        <span class="wordmark">IIRO Repository</span>
+        <span class="tag">Open Access</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link-home">Home</a>
+        <a href="papers.html" class="nav-link-papers">Papers</a>
+        <a href="submit.html" class="nav-link-submit nav-submit-btn">Submit Paper</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb" id="detail-breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <a href="papers.html">Papers</a>
+        <span class="sep">/</span>
+        <span>Loading…</span>
+      </nav>
+
+      <!-- ── DETAIL LAYOUT ── -->
+      <div class="paper-detail-wrap" id="paper-detail-main">
+
+        <!-- LEFT: Main content -->
+        <article class="paper-detail-main" aria-label="Paper details">
+
+          <!-- Title -->
+          <h1 class="paper-detail-title" id="detail-title">Loading…</h1>
+
+          <!-- Authors -->
+          <div class="paper-detail-authors" id="detail-authors"></div>
+          <div class="paper-detail-affiliations" id="detail-affiliations"></div>
+
+          <!-- Badges -->
+          <div class="paper-badges" id="detail-badges"></div>
+
+          <hr class="detail-divider" />
+
+          <!-- Abstract -->
+          <div>
+            <div class="detail-section-label">Abstract</div>
+            <p class="paper-abstract-text" id="detail-abstract">Loading abstract…</p>
+          </div>
+
+          <hr class="detail-divider" />
+
+          <!-- Keywords -->
+          <div>
+            <div class="detail-section-label">Keywords</div>
+            <div class="paper-detail-keywords" id="detail-keywords"></div>
+          </div>
+
+          <hr class="detail-divider" />
+
+          <!-- Citation -->
+          <div>
+            <div class="detail-section-label">Cite this paper</div>
+            <div class="citation-box" id="detail-citation">Loading citation…</div>
+            <div class="citation-actions">
+              <button class="btn btn-sm" id="copy-bibtex" style="background:var(--paper-warm);border:1.5px solid var(--border);color:var(--ink-soft);">Export BibTeX</button>
+              <button class="btn btn-sm" id="copy-citation" style="background:var(--paper-warm);border:1.5px solid var(--border);color:var(--ink-soft);" onclick="copyCitation()">Copy Citation</button>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- RIGHT: Sidebar -->
+        <aside class="paper-detail-sidebar" aria-label="Paper actions and metadata">
+
+          <!-- Download -->
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">Access Paper</div>
+            <a href="#" class="download-btn" id="detail-download" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download PDF
+            </a>
+            <a href="#" class="sidebar-link-btn" id="detail-dataset" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              View Dataset
+            </a>
+            <a href="#" class="sidebar-link-btn" id="detail-code" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Code Repository
+            </a>
+          </div>
+
+          <!-- Metadata -->
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">Metadata</div>
+            <div class="sidebar-meta-row" id="detail-meta">
+              <div class="loading-spinner" style="width:24px;height:24px;border-width:2px;" aria-label="Loading metadata"></div>
+            </div>
+          </div>
+
+          <!-- Related Papers -->
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">Related Papers</div>
+            <div id="related-papers">
+              <div class="loading-spinner" style="width:24px;height:24px;border-width:2px;" aria-label="Loading related papers"></div>
+            </div>
+          </div>
+
+          <!-- License notice -->
+          <div class="info-box" style="margin-bottom:0;">
+            <strong style="font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px;">Open Access</strong>
+            This paper is freely available under an open license. You may read, download, and share it in accordance with the paper's stated license.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer" aria-label="Site footer" style="margin-top:40px;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">IIRO Repository</div>
+          <p>Open-access research repository by the Independent Institute for Interdisciplinary Research.</p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Repository</div>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="papers.html">Browse Papers</a></li>
+            <li><a href="submit.html">Submit Paper</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul>
+            <li><a href="https://zenodo.org" target="_blank" rel="noopener">Zenodo DOIs</a></li>
+            <li><a href="https://orcid.org" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://creativecommons.org" target="_blank" rel="noopener">CC Licenses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">About</div>
+          <ul><li><a href="https://iiro.in" target="_blank">iiro.in</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 IIRO Research Repository · All papers under open licenses</p>
+        <div class="footer-badges">
+          <span class="footer-badge">Open Access</span>
+          <span class="footer-badge">CC Licensed</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function copyCitation() {
+      const text = document.getElementById('detail-citation').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('copy-citation');
+        btn.textContent = '✓ Copied!';
+        setTimeout(() => btn.textContent = 'Copy Citation', 2000);
+      });
+    }
+  </script>
+</body>
+</html>

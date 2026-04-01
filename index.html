@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IIRO Research Repository — Open Access Academic Publishing</title>
+  <meta name="description" content="Open-access research repository hosted by the Independent Institute for Interdisciplinary Research (IIRO). Browse, search, and download peer-reviewed papers freely." />
+  <meta property="og:title" content="IIRO Research Repository" />
+  <meta property="og:description" content="Open-access, moderated research repository for independent and interdisciplinary research." />
+  <meta property="og:url" content="https://iiro.in" />
+  <link rel="canonical" href="https://iiro.in/" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-wrap">
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="IIRO Repository Home">
+        <span class="wordmark">IIRO Repository</span>
+        <span class="tag">Open Access</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link-home active">Home</a>
+        <a href="papers.html" class="nav-link-papers">Papers</a>
+        <a href="submit.html" class="nav-link-submit nav-submit-btn">Submit Paper</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ── HERO ── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Independent Institute for Interdisciplinary Research</p>
+        <h1 id="hero-title">
+          Open-access research,<br>
+          <em>freely shared.</em>
+        </h1>
+        <p class="hero-sub">
+          A moderated, open-access repository publishing peer-reviewed work across disciplines. Every paper is freely available — no paywalls, no subscriptions.
+        </p>
+        <div class="hero-ctas">
+          <a href="papers.html" class="btn btn-primary">Browse Papers →</a>
+          <a href="submit.html" class="btn btn-outline">Submit Your Research</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── STATS ── -->
+    <section class="stats-strip" aria-label="Repository statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-num" id="stat-papers">—</span>
+            <span class="stat-label">Published Papers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-authors">—</span>
+            <span class="stat-label">Authors</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-topics">—</span>
+            <span class="stat-label">Research Topics</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-years">—</span>
+            <span class="stat-label">Years Covered</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── LATEST PAPERS ── -->
+    <section class="section-py" aria-labelledby="latest-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Most Recent</span>
+            <h2 class="section-title" id="latest-heading">Latest Publications</h2>
+          </div>
+          <a href="papers.html" class="section-link">View all papers →</a>
+        </div>
+        <div id="latest-papers">
+          <div class="loading-spinner" aria-label="Loading papers"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TOPICS ── -->
+    <section class="section-py" style="background:var(--paper-warm);border-top:1px solid var(--border);border-bottom:1px solid var(--border);" aria-labelledby="topics-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-label">Browse by Field</span>
+            <h2 class="section-title" id="topics-heading">Research Topics</h2>
+          </div>
+        </div>
+        <div class="topics-grid" id="topics-grid">
+          <div class="loading-spinner" aria-label="Loading topics"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT / MISSION ── -->
+    <section class="section-py" aria-labelledby="mission-heading">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;">
+          <div>
+            <span class="section-label">About the Repository</span>
+            <h2 class="section-title" id="mission-heading" style="margin-bottom:18px;">Committed to open science</h2>
+            <p style="font-size:.96rem;color:var(--ink-soft);line-height:1.85;margin-bottom:16px;">
+              The IIRO Research Repository is a free, open-access platform for publishing and discovering independent and interdisciplinary research. We believe knowledge should be freely accessible to everyone.
+            </p>
+            <p style="font-size:.96rem;color:var(--ink-soft);line-height:1.85;margin-bottom:24px;">
+              All submissions undergo editorial review before publication. Our moderation process ensures quality while keeping submission free and open to all researchers.
+            </p>
+            <a href="submit.html" class="btn btn-primary">Submit Your Paper</a>
+          </div>
+          <div>
+            <div style="background:var(--paper-warm);border:1px solid var(--border);border-radius:var(--radius-md);padding:28px;">
+              <div style="margin-bottom:20px;">
+                <span class="section-label" style="margin-bottom:8px;display:block;">Our Principles</span>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:14px;">
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <span style="color:var(--accent);font-size:1.2rem;line-height:1;">✦</span>
+                  <div>
+                    <div style="font-family:var(--font-mono);font-size:.78rem;font-weight:500;color:var(--ink);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px;">Free Forever</div>
+                    <div style="font-size:.84rem;color:var(--ink-muted);">No charges to publish or access. Ever.</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <span style="color:var(--accent);font-size:1.2rem;line-height:1;">✦</span>
+                  <div>
+                    <div style="font-family:var(--font-mono);font-size:.78rem;font-weight:500;color:var(--ink);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px;">Moderated Quality</div>
+                    <div style="font-size:.84rem;color:var(--ink-muted);">All papers reviewed before publication.</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <span style="color:var(--accent);font-size:1.2rem;line-height:1;">✦</span>
+                  <div>
+                    <div style="font-family:var(--font-mono);font-size:.78rem;font-weight:500;color:var(--ink);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px;">Open Licenses</div>
+                    <div style="font-size:.84rem;color:var(--ink-muted);">CC BY and other open licenses supported.</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <span style="color:var(--accent);font-size:1.2rem;line-height:1;">✦</span>
+                  <div>
+                    <div style="font-family:var(--font-mono);font-size:.78rem;font-weight:500;color:var(--ink);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px;">DOI & Citation</div>
+                    <div style="font-size:.84rem;color:var(--ink-muted);">Zenodo DOIs and BibTeX export included.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">IIRO Repository</div>
+          <p>Open-access research repository by the Independent Institute for Interdisciplinary Research. Hosted freely on GitHub Pages.</p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Repository</div>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="papers.html">Browse Papers</a></li>
+            <li><a href="submit.html">Submit Paper</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul>
+            <li><a href="https://zenodo.org" target="_blank" rel="noopener">Zenodo DOIs</a></li>
+            <li><a href="https://orcid.org" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://creativecommons.org" target="_blank" rel="noopener">CC Licenses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">About</div>
+          <ul>
+            <li><a href="https://iiro.in" target="_blank">iiro.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 IIRO Research Repository · Built with GitHub Pages · All papers under open licenses</p>
+        <div class="footer-badges">
+          <span class="footer-badge">Open Access</span>
+          <span class="footer-badge">CC Licensed</span>
+          <span class="footer-badge">Free Forever</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

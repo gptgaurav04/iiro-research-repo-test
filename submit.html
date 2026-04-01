@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Paper — IIRO Research Repository</title>
+  <meta name="description" content="Submit your research paper to the IIRO open-access repository. All submissions are reviewed by editors before publication." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-wrap">
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="IIRO Repository Home">
+        <span class="wordmark">IIRO Repository</span>
+        <span class="tag">Open Access</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link-home">Home</a>
+        <a href="papers.html" class="nav-link-papers">Papers</a>
+        <a href="submit.html" class="nav-link-submit nav-submit-btn">Submit Paper</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ── PAGE HEADER ── -->
+    <div class="page-header">
+      <div class="container">
+        <div class="page-header-inner">
+          <div>
+            <h1 class="page-header-title">Submit a Paper</h1>
+            <p class="page-header-sub">All submissions are free. All papers undergo editorial review before publication.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="submit-layout">
+
+        <!-- ── FORM ── -->
+        <div class="submit-form-wrap">
+          <!-- Success state -->
+          <div class="success-state" id="submit-success">
+            <div class="success-icon">✓</div>
+            <h2 class="success-title">Submission Sent!</h2>
+            <p class="success-desc">
+              Your submission has been opened as a GitHub Issue for editorial review. You'll be notified via GitHub when the editors have reviewed your paper. Thank you for contributing to open science.
+            </p>
+            <a href="papers.html" class="btn btn-primary mt-6" style="margin-top:24px;">Browse Papers</a>
+          </div>
+
+          <!-- The form -->
+          <form id="submit-form" novalidate aria-label="Paper submission form">
+
+            <!-- Paper Information -->
+            <div class="form-section">
+              <div class="form-section-title">01 — Paper Information</div>
+
+              <div class="form-group">
+                <label class="form-label" for="title">Paper Title <span class="req">*</span></label>
+                <input type="text" id="title" name="title" class="form-input" required placeholder="Full title of the paper" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="year">Publication Year <span class="req">*</span></label>
+                  <input type="number" id="year" name="year" class="form-input" required placeholder="e.g. 2024" min="1900" max="2030" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="topic">Research Topic <span class="req">*</span></label>
+                  <select id="topic" name="topic" class="form-select" required>
+                    <option value="">Select topic…</option>
+                    <option>Environmental Studies</option>
+                    <option>Political Science</option>
+                    <option>Science & Technology Studies</option>
+                    <option>Economics</option>
+                    <option>Sociology</option>
+                    <option>Public Health</option>
+                    <option>Education</option>
+                    <option>History</option>
+                    <option>Philosophy</option>
+                    <option>Law</option>
+                    <option>Psychology</option>
+                    <option>Anthropology</option>
+                    <option>Media & Communication</option>
+                    <option>Gender Studies</option>
+                    <option>Development Studies</option>
+                    <option>Interdisciplinary / Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="abstract">Abstract <span class="req">*</span></label>
+                <textarea id="abstract" name="abstract" class="form-textarea" required rows="6" placeholder="Paste the full abstract of your paper…"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="keywords">Keywords <span class="req">*</span></label>
+                <input type="text" id="keywords" name="keywords" class="form-input" required placeholder="Comma-separated keywords, e.g. climate change, urban resilience, community" />
+                <p class="form-hint">Separate keywords with commas. Use 5–10 keywords.</p>
+              </div>
+            </div>
+
+            <!-- Authors -->
+            <div class="form-section">
+              <div class="form-section-title">02 — Authors & Affiliations</div>
+
+              <div class="form-group">
+                <label class="form-label" for="authors">Author Names <span class="req">*</span></label>
+                <textarea id="authors" name="authors" class="form-textarea" required rows="3" placeholder="One author per line, e.g.:&#10;Priya Sharma&#10;Arjun Mehta&#10;Leila Hassan"></textarea>
+                <p class="form-hint">List all authors, one per line, in the order they should appear.</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="affiliations">Affiliations</label>
+                <textarea id="affiliations" name="affiliations" class="form-textarea" rows="3" placeholder="One affiliation per line (matching author order), e.g.:&#10;IIRO, New Delhi&#10;Jawaharlal Nehru University&#10;Cairo University"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="orcid">ORCID iD(s)</label>
+                <input type="text" id="orcid" name="orcid" class="form-input" placeholder="e.g. 0000-0002-1825-0097, 0000-0001-9876-5432" />
+                <p class="form-hint">Optional. Comma-separated ORCID iDs, one per author (leave blank for authors without ORCID).</p>
+              </div>
+            </div>
+
+            <!-- Links & Identifiers -->
+            <div class="form-section">
+              <div class="form-section-title">03 — Links & Identifiers</div>
+
+              <div class="form-group">
+                <label class="form-label" for="pdf_link">PDF Link <span class="req">*</span></label>
+                <input type="url" id="pdf_link" name="pdf_link" class="form-input" required placeholder="https://zenodo.org/record/... or Google Drive link" />
+                <p class="form-hint">A publicly accessible URL to your PDF. We recommend uploading to <a href="https://zenodo.org" target="_blank">Zenodo</a> (free DOI + hosting).</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="doi">DOI</label>
+                <input type="text" id="doi" name="doi" class="form-input" placeholder="e.g. 10.5281/zenodo.1234567" />
+                <p class="form-hint">If you have a DOI (e.g. from Zenodo). Leave blank if not yet assigned.</p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="dataset_link">Dataset Link</label>
+                  <input type="url" id="dataset_link" name="dataset_link" class="form-input" placeholder="https://zenodo.org/record/…" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="code_repository">Code Repository</label>
+                  <input type="url" id="code_repository" name="code_repository" class="form-input" placeholder="https://github.com/…" />
+                </div>
+              </div>
+            </div>
+
+            <!-- License -->
+            <div class="form-section">
+              <div class="form-section-title">04 — License</div>
+
+              <div class="form-group">
+                <label class="form-label" for="license">Open License <span class="req">*</span></label>
+                <select id="license" name="license" class="form-select" required>
+                  <option value="">Select a license…</option>
+                  <option value="CC BY 4.0">CC BY 4.0 — Attribution (most open)</option>
+                  <option value="CC BY-SA 4.0">CC BY-SA 4.0 — Attribution-ShareAlike</option>
+                  <option value="CC BY-NC 4.0">CC BY-NC 4.0 — Attribution-NonCommercial</option>
+                  <option value="CC BY-NC-SA 4.0">CC BY-NC-SA 4.0 — Attribution-NonCommercial-ShareAlike</option>
+                  <option value="CC BY-ND 4.0">CC BY-ND 4.0 — Attribution-NoDerivs</option>
+                  <option value="CC0 1.0">CC0 1.0 — Public Domain</option>
+                </select>
+                <p class="form-hint">We require all papers to be submitted under an open license. <a href="https://creativecommons.org/choose/" target="_blank" rel="noopener">Help me choose →</a></p>
+              </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="form-section">
+              <div class="form-section-title">05 — Contact & Notes</div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact_email">Contact Email <span class="req">*</span></label>
+                <input type="email" id="contact_email" name="contact_email" class="form-input" required placeholder="your@email.com" />
+                <p class="form-hint">Used only to contact you about your submission. Not published.</p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="notes">Additional Notes</label>
+                <textarea id="notes" name="notes" class="form-textarea" rows="3" placeholder="Anything else the editors should know about this submission…"></textarea>
+              </div>
+            </div>
+
+            <div class="warning-box" style="margin-bottom:20px;">
+              <strong style="font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px;">Before you submit</strong>
+              By submitting, you confirm that (1) you are an author or have permission to submit this paper, (2) the paper is not already published in a venue that prohibits open-access sharing, and (3) you agree to the selected open license.
+            </div>
+
+            <button type="submit" class="form-submit-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Submit for Review
+            </button>
+
+          </form>
+        </div>
+
+        <!-- ── SIDEBAR ── -->
+        <aside class="submit-sidebar" aria-label="Submission information">
+
+          <!-- Workflow -->
+          <div class="workflow-card">
+            <div class="sidebar-card-title" style="font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-muted);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);">Review Workflow</div>
+            <div class="workflow-step">
+              <div class="step-num">1</div>
+              <div class="step-content">
+                <div class="step-title">Submit Form</div>
+                <div class="step-desc">Fill in all required fields and click Submit.</div>
+              </div>
+            </div>
+            <div class="workflow-step">
+              <div class="step-num">2</div>
+              <div class="step-content">
+                <div class="step-title">GitHub Issue Created</div>
+                <div class="step-desc">Your submission opens a GitHub Issue for editors to review.</div>
+              </div>
+            </div>
+            <div class="workflow-step">
+              <div class="step-num">3</div>
+              <div class="step-content">
+                <div class="step-title">Editorial Review</div>
+                <div class="step-desc">Editors evaluate the submission for quality and scope.</div>
+              </div>
+            </div>
+            <div class="workflow-step">
+              <div class="step-num">4</div>
+              <div class="step-content">
+                <div class="step-title">Decision</div>
+                <div class="step-desc">You are notified of acceptance, revisions requested, or rejection via GitHub.</div>
+              </div>
+            </div>
+            <div class="workflow-step">
+              <div class="step-num">5</div>
+              <div class="step-content">
+                <div class="step-title">Publication</div>
+                <div class="step-desc">Accepted papers are added to the public database and published.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tips -->
+          <div class="workflow-card">
+            <div class="sidebar-card-title" style="font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-muted);margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--border);">Tips for Authors</div>
+            <ul style="display:flex;flex-direction:column;gap:10px;">
+              <li style="display:flex;gap:10px;font-size:.84rem;color:var(--ink-soft);line-height:1.5;">
+                <span style="color:var(--teal);flex-shrink:0;">→</span>
+                Upload your PDF to <a href="https://zenodo.org" target="_blank" rel="noopener">Zenodo</a> first to get a free DOI before submitting here.
+              </li>
+              <li style="display:flex;gap:10px;font-size:.84rem;color:var(--ink-soft);line-height:1.5;">
+                <span style="color:var(--teal);flex-shrink:0;">→</span>
+                Register for an <a href="https://orcid.org" target="_blank" rel="noopener">ORCID iD</a> to link your publications to your scholarly identity.
+              </li>
+              <li style="display:flex;gap:10px;font-size:.84rem;color:var(--ink-soft);line-height:1.5;">
+                <span style="color:var(--teal);flex-shrink:0;">→</span>
+                We accept preprints, working papers, and published articles (check your publisher's policy on open access).
+              </li>
+              <li style="display:flex;gap:10px;font-size:.84rem;color:var(--ink-soft);line-height:1.5;">
+                <span style="color:var(--teal);flex-shrink:0;">→</span>
+                Typical review time is 2–4 weeks. You'll be notified via GitHub Issue comments.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Info box -->
+          <div class="info-box">
+            <strong style="font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px;">100% Free</strong>
+            Submission, review, and publication on IIRO Repository are completely free for all researchers.
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer" aria-label="Site footer" style="margin-top:0;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">IIRO Repository</div>
+          <p>Open-access research repository by the Independent Institute for Interdisciplinary Research.</p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Repository</div>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="papers.html">Browse Papers</a></li>
+            <li><a href="submit.html">Submit Paper</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul>
+            <li><a href="https://zenodo.org" target="_blank" rel="noopener">Zenodo DOIs</a></li>
+            <li><a href="https://orcid.org" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://creativecommons.org" target="_blank" rel="noopener">CC Licenses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">About</div>
+          <ul><li><a href="https://iiro.in" target="_blank">iiro.in</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 IIRO Research Repository · All papers under open licenses</p>
+        <div class="footer-badges">
+          <span class="footer-badge">Open Access</span>
+          <span class="footer-badge">Free Forever</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

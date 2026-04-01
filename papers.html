@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Papers — IIRO Research Repository</title>
+  <meta name="description" content="Search and browse all published research papers in the IIRO open-access repository. Filter by topic, year, author, or keyword." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-wrap">
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="IIRO Repository Home">
+        <span class="wordmark">IIRO Repository</span>
+        <span class="tag">Open Access</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link-home">Home</a>
+        <a href="papers.html" class="nav-link-papers">Papers</a>
+        <a href="submit.html" class="nav-link-submit nav-submit-btn">Submit Paper</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ── PAGE HEADER ── -->
+    <div class="page-header">
+      <div class="container">
+        <div class="page-header-inner">
+          <div>
+            <h1 class="page-header-title">Research Papers</h1>
+            <p class="page-header-sub">Browse and search all open-access publications</p>
+          </div>
+          <a href="submit.html" class="btn btn-primary btn-sm">+ Submit Paper</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SEARCH + FILTERS ── -->
+    <div class="container" style="padding-top:32px;">
+      <div class="search-bar-wrap" role="search">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search by title, author, keyword, abstract…"
+              aria-label="Search papers"
+              autocomplete="off"
+            />
+          </div>
+          <button class="btn btn-primary" onclick="document.getElementById('search-input').dispatchEvent(new Event('input'))">Search</button>
+        </div>
+        <div class="filter-row">
+          <select id="filter-year" class="filter-select" aria-label="Filter by year">
+            <option value="">All Years</option>
+          </select>
+          <select id="filter-topic" class="filter-select" aria-label="Filter by topic">
+            <option value="">All Topics</option>
+          </select>
+          <select id="filter-license" class="filter-select" aria-label="Filter by license">
+            <option value="">All Licenses</option>
+          </select>
+          <span class="results-count" id="results-count" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <!-- ── PAPERS LIST ── -->
+      <div id="papers-list" aria-live="polite" aria-label="Search results">
+        <div class="loading-spinner" aria-label="Loading papers"></div>
+      </div>
+
+      <!-- ── PAGINATION ── -->
+      <div id="pagination" aria-label="Pagination"></div>
+    </div>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer" aria-label="Site footer" style="margin-top:40px;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="wordmark">IIRO Repository</div>
+          <p>Open-access research repository by the Independent Institute for Interdisciplinary Research.</p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Repository</div>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="papers.html">Browse Papers</a></li>
+            <li><a href="submit.html">Submit Paper</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul>
+            <li><a href="https://zenodo.org" target="_blank" rel="noopener">Zenodo DOIs</a></li>
+            <li><a href="https://orcid.org" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://creativecommons.org" target="_blank" rel="noopener">CC Licenses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">About</div>
+          <ul>
+            <li><a href="https://iiro.in" target="_blank">iiro.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 IIRO Research Repository · All papers under open licenses</p>
+        <div class="footer-badges">
+          <span class="footer-badge">Open Access</span>
+          <span class="footer-badge">CC Licensed</span>
+          <span class="footer-badge">Free Forever</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
