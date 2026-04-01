@@ -6,6 +6,26 @@
     "version": "1.0.0"
   },
   "papers": [
+    
+     {
+      "id": "iiro-2026-001",
+      "title": "Test By Gaurav",
+      "authors": ["Fatima Al-Rashid", "Samuel Okonkwo", "Mei Lin Chen"],
+      "affiliations": ["American University of Beirut", "Independent Researcher", "National Taiwan University"],
+      "year": 2023,
+      "abstract": "Digital citizen assemblies have emerged as a promising mechanism for scaling deliberative democracy. This comparative study examines twelve digital citizen assemblies conducted between 2020–2023 across diverse geopolitical contexts. Using mixed-methods analysis, we identify design patterns that enhance collective intelligence while mitigating polarisation and elite capture. Our findings contribute to the theory and practice of digital democracy.",
+      "keywords": ["citizen assembly", "deliberative democracy", "collective intelligence", "digital participation", "governance"],
+      "topic": "Political Science",
+      "doi": "10.5281/zenodo.3456789",
+      "dataset_link": "https://zenodo.org/record/3456789",
+      "code_repository": "https://github.com/example/citizen-assembly-data",
+      "pdf_link": "papers/iiro-2023-001.pdf",
+      "license": "CC BY 4.0",
+      "citation": "Al-Rashid, F., Okonkwo, S., & Chen, M. L. (2023). Collective Intelligence and Democratic Deliberation: Lessons from Digital Citizen Assemblies. IIRO Research Repository. https://doi.org/10.5281/zenodo.3456789",
+      "orcid": ["", "0000-0002-7777-8888", ""],
+      "submitted": "2023-09-10",
+      "published": "2023-10-05"
+    },
     {
       "id": "iiro-2024-001",
       "title": "Climate Resilience in Urban Informal Settlements: A Participatory Action Research Framework",
