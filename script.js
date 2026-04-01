@@ -5,8 +5,8 @@
 // ── CONFIG ───────────────────────────────────────────────────
 const CONFIG = {
   DB_URL: 'database.json',
-  GITHUB_REPO: 'YOUR-USERNAME/iiro-research-repo', // Change this
-  GITHUB_ISSUES_URL: 'https://github.com/YOUR-USERNAME/iiro-research-repo/issues/new', // Change this
+  GITHUB_REPO: 'gptgaurav04/iiro-research-repo-test', // Change this
+  GITHUB_ISSUES_URL: 'https://github.com/gptgaurav04/iiro-research-repo-test.git', // Change this
   PAPERS_PER_PAGE: 10,
 };
 
